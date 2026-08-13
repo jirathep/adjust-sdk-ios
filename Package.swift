@@ -13,7 +13,7 @@ let package = Package(
             targets: ["TDHAnalytics"]),
     ],
     dependencies: [
-      .package(url: "https://github.com/firebase/firebase-ios-sdk.git", "9.0.0" ..< "11.0.0"),
+      .package(url: "https://github.com/firebase/firebase-ios-sdk.git", exact: "11.1.0"),
       .package(url: "https://github.com/AppsFlyerSDK/AppsFlyerFramework.git", from: "6.1.0"),
     ],
     targets: [
